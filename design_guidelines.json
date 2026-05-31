@@ -1,0 +1,260 @@
+{
+  "project": "Votka - Custom Mobile Keyboard App",
+  "platform": "React Native (Expo)",
+  "archetype": "3 (Pastel & Soft) & 4 (Swiss & High-Contrast) Blend",
+  "theme": "Light & Dark Mode Supported",
+  "design_philosophy": {
+    "core_principles": [
+      "Minimize on-screen clutter: High-frequency actions immediately available.",
+      "Tactile feedback: Use visual press states, shadows, and subtle haptics to make keys feel physical.",
+      "Progressive disclosure: Advanced settings tucked away elegantly.",
+      "Gboard-level fluidity: Fast response times, accurate touch targets, and frictionless transitions."
+    ]
+  },
+  "typography": {
+    "font_family": "System",
+    "hierarchy": {
+      "h1": {
+        "fontSize": 32,
+        "fontWeight": "800",
+        "letterSpacing": -0.5,
+        "lineHeight": 40
+      },
+      "h2": {
+        "fontSize": 24,
+        "fontWeight": "700",
+        "letterSpacing": -0.3,
+        "lineHeight": 32
+      },
+      "h3": {
+        "fontSize": 18,
+        "fontWeight": "600",
+        "lineHeight": 28
+      },
+      "body": {
+        "fontSize": 16,
+        "fontWeight": "400",
+        "lineHeight": 24
+      },
+      "key_label": {
+        "fontSize": 22,
+        "fontWeight": "500"
+      },
+      "key_label_small": {
+        "fontSize": 14,
+        "fontWeight": "600"
+      },
+      "caption": {
+        "fontSize": 12,
+        "fontWeight": "500",
+        "textTransform": "uppercase",
+        "letterSpacing": 1.2
+      }
+    }
+  },
+  "colors": {
+    "app_ui": {
+      "light": {
+        "background": "#F9FAFB",
+        "surface": "#FFFFFF",
+        "primary": "#8B5CF6",
+        "primary_active": "#7C3AED",
+        "text_main": "#111827",
+        "text_muted": "#6B7280",
+        "border": "#E5E7EB",
+        "success": "#10B981"
+      },
+      "dark": {
+        "background": "#111827",
+        "surface": "#1F2937",
+        "primary": "#A78BFA",
+        "primary_active": "#8B5CF6",
+        "text_main": "#F9FAFB",
+        "text_muted": "#9CA3AF",
+        "border": "#374151",
+        "success": "#34D399"
+      }
+    },
+    "keyboard_themes": {
+      "light_default": {
+        "background": "#D1D5DB",
+        "key_bg": "#FFFFFF",
+        "key_bg_special": "#9CA3AF",
+        "key_text": "#1F2937",
+        "key_text_special": "#111827",
+        "key_shadow": "rgba(0,0,0,0.2)"
+      },
+      "dark_default": {
+        "background": "#1F2937",
+        "key_bg": "#374151",
+        "key_bg_special": "#4B5563",
+        "key_text": "#F9FAFB",
+        "key_text_special": "#E5E7EB",
+        "key_shadow": "rgba(0,0,0,0.5)"
+      },
+      "pastel_dream": {
+        "background": "#FDF4FF",
+        "key_bg": "#FAE8FF",
+        "key_bg_special": "#F5D0FE",
+        "key_text": "#701A75",
+        "key_text_special": "#86198F",
+        "key_shadow": "rgba(134,25,143,0.15)"
+      },
+      "neon_cyber": {
+        "background": "#09090B",
+        "key_bg": "#18181B",
+        "key_bg_special": "#27272A",
+        "key_text": "#A3E635",
+        "key_text_special": "#84CC16",
+        "key_shadow": "rgba(163,230,53,0.3)",
+        "key_border": "#3F6212"
+      },
+      "monochrome": {
+        "background": "#000000",
+        "key_bg": "#171717",
+        "key_bg_special": "#262626",
+        "key_text": "#FFFFFF",
+        "key_text_special": "#A3A3A3",
+        "key_shadow": "transparent"
+      }
+    }
+  },
+  "spacing": {
+    "keyboard": {
+      "key_gap": 6,
+      "row_gap": 8,
+      "keyboard_padding_horizontal": 4,
+      "keyboard_padding_vertical": 8,
+      "key_corner_radius": 6
+    },
+    "app": {
+      "screen_padding": 20,
+      "element_gap": 16,
+      "section_gap": 32,
+      "button_padding_v": 14,
+      "button_padding_h": 24,
+      "card_padding": 16,
+      "border_radius_sm": 8,
+      "border_radius_md": 12,
+      "border_radius_lg": 16,
+      "border_radius_full": 9999
+    }
+  },
+  "components": {
+    "button": {
+      "primary": "background: primary, borderRadius: full, height: 52px, center aligned",
+      "secondary": "background: surface, border: 1px solid border, borderRadius: full",
+      "text": "color: primary, transparent background"
+    },
+    "keyboard_key": {
+      "base": "min-height: 46px, flex: 1, justify-content: center, align-items: center, borderRadius: 6, shadowOffset: {width: 0, height: 1}, shadowOpacity: 1, shadowRadius: 0",
+      "pressed_state": "transform: scale(0.95), shadowOpacity: 0",
+      "special_key": "wider flex ratio, secondary background color (e.g. shift, backspace, enter)",
+      "spacebar": "flex: 3"
+    },
+    "theme_card": {
+      "container": "borderRadius: 16, overflow: hidden, border: 2px solid border (active gets primary border)",
+      "preview": "height: 120, background: keyboard_background, mini mock keys inside"
+    },
+    "list_item": {
+      "container": "flex-row, align-items: center, justify-content: space-between, paddingVertical: 16, borderBottomWidth: 1, borderBottomColor: border",
+      "icon_box": "width: 40, height: 40, borderRadius: 10, background: primary with 10% opacity, center icon"
+    }
+  },
+  "screens": {
+    "onboarding": {
+      "layout": "FullScreen with Safe Areas",
+      "elements": [
+        "Hero Image: 'keyboard_hero_3d' centered, soft floating animation",
+        "Title: 'Meet Votka. Your new default.'",
+        "Subtitle: 'Type faster, customize everything, and express yourself.'",
+        "CTA: 'Get Started' sticky at bottom"
+      ]
+    },
+    "setup_tutorial": {
+      "layout": "Step-by-step wizard",
+      "elements": [
+        "Step 1: Go to Settings",
+        "Step 2: Keyboards -> Add New Keyboard -> Votka",
+        "Step 3: Allow Full Access",
+        "Use list_item styles for steps, with checkmarks for completed steps."
+      ]
+    },
+    "home_tab": {
+      "layout": "ScrollView with Safe Areas",
+      "elements": [
+        "Header: 'Votka', large title",
+        "Hero Banner: Showing current active theme preview with an 'Edit' overlay",
+        "Quick Actions Grid: Themes, Shortcuts, Sounds, Languages",
+        "Recent Clipboard snippet card (if permissions granted)"
+      ]
+    },
+    "keyboard_preview_tab": {
+      "layout": "Split screen",
+      "elements": [
+        "Top half: TextInput playground 'Type here to test...'",
+        "Bottom half: The fully functional Votka keyboard matching selected theme",
+        "Keyboard Features: QWERTY layout, 123/ABC toggle, Emoji icon, Spacebar, Return, Backspace"
+      ]
+    },
+    "themes_tab": {
+      "layout": "Grid Layout (2 columns)",
+      "elements": [
+        "Section: 'Preset Themes' (Light, Dark, Neon, Pastel, Monochrome)",
+        "Section: 'Custom Themes' -> '+' Button to launch customizer",
+        "Customizer: Sliders for Background Color, Key Color, Key Text Color, Accent"
+      ]
+    },
+    "settings_tab": {
+      "layout": "SectionList",
+      "elements": [
+        "Toggles: Key Sounds, Haptic Feedback, Auto-Capitalization, Auto-Correct",
+        "Sliders: Key Height, Border Radius",
+        "Navigation: Text Shortcuts, Clipboard Manager, Languages"
+      ]
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "app_icon",
+        "url": "https://static.prod-images.emergentagent.com/jobs/e8645573-28ee-4013-8993-b8cb03e80590/images/b04ff15b61d94bf431528753d16a510f3544ea5f6d0c10bc6ed80d9fc0dd7fea.png",
+        "description": "Tactile Votka keycap icon for header or splash screen"
+      },
+      {
+        "category": "onboarding_bg",
+        "url": "https://static.prod-images.emergentagent.com/jobs/e8645573-28ee-4013-8993-b8cb03e80590/images/54fe339fdf34c856045cf61ca103f8e3c936bdc82470c4e811c08e46e2540036.png",
+        "description": "Soft pastel background shapes for setup steps"
+      },
+      {
+        "category": "hero_banner",
+        "url": "https://static.prod-images.emergentagent.com/jobs/e8645573-28ee-4013-8993-b8cb03e80590/images/df5a634ba82d6e0f99186677b74c5c688d6649c2259e5c39ef479b9b8e0b8e11.png",
+        "description": "Floating 3D keyboard for Home Tab banner"
+      },
+      {
+        "category": "tutorial_context",
+        "url": "https://images.unsplash.com/photo-1691207737881-0dd5d3aa732a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjB0eXBpbmclMjBvbiUyMHNtYXJ0cGhvbmUlMjBzY3JlZW58ZW58MHx8fHwxNzgwMjM5MjM4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Context image of phone screen for tutorial steps"
+      }
+    ]
+  },
+  "interactions": {
+    "key_press": "Use React Native `Pressable` with `onPressIn` and `onPressOut` to scale the key down slightly (0.95) and remove the drop-shadow to simulate a physical key press.",
+    "theme_switch": "Smooth cross-fade background colors using `Animated.timing` or `Reanimated`.",
+    "haptics": "Trigger `Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)` on every key press if enabled in settings."
+  },
+  "accessibility": {
+    "testing": "All interactive elements must include `testID` attribute.",
+    "touch_targets": "All setting toggles and list items must be at least 44px tall.",
+    "contrast": "Ensure the key text contrast ratio is above 4.5:1 against the key background for legibility."
+  },
+  "instructions_to_main_agent": [
+    "Use standard React Native components: View, Text, ScrollView, TextInput, Pressable, StyleSheet.",
+    "Do NOT use any HTML tags. Everything must be mobile native components.",
+    "Use @expo/vector-icons (e.g. Ionicons or MaterialIcons) for icons.",
+    "Create a robust Keyboard state manager to handle theme switching and preview state.",
+    "Implement the keyboard rows accurately: Row 1 (QWERTYUIOP), Row 2 (ASDFGHJKL), Row 3 (Shift, ZXCVBNM, Backspace), Row 4 (123, Emoji, Space, Return).",
+    "Calculate key widths based on screen width using Dimensions.get('window').width to ensure keys fill the space properly.",
+    "Ensure `testID` is applied correctly. For React Native, use `testID` instead of `data-testid`."
+  ]
+}
